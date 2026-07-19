@@ -1,0 +1,2 @@
+# TinyML-based-human-activity-recognition-on-embedded-devices
+**TinyML-based Human Activity Recognition** on an ESP32, enabling real-time activity detection directly on the device. Unlike conventional cloud-based solutions, it minimizes internet and cloud dependency, reducing latency, improving privacy, lowering power consumption, and ensuring reliable offline operation through efficient edge AI inference.
